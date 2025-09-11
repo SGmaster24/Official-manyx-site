@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>Document</title>
+  </head>
+  <body class="overflow-x-hidden scroll-smooth">
+    <div
+      id="mobile-menu"
+      class="bg-neutral-950 fixed h-dvh w-dvw z-[100] flex justify-between px-[16px] pt-[16px] transition-all duration-300 ease-in-out md:hidden"
+    >
+      <div class="flex flex-col gap-4">
+        <a
+          href="#home"
+          onclick="closeNav()"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Home</a
+        >
+        <a
+          href="#service1"
+          onclick="closeNav()"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Services</a
+        >
+        <a
+          href="#about"
+          onclick="closeNav()"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >About</a
+        >
+        <a
+          href="./gallery.html"
+          onclick="closeNav()"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Portfolio</a
+        >
+        <a
+          href="#contact"
+          onclick="closeNav()"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Contact us</a
+        >
+      </div>
+      <div>
+        <a href="#a" onclick="closeNav()">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 12 12"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="mt-4"
+          >
+            <path
+              d="M1.2 12L0 10.8L4.8 6L0 1.2L1.2 0L6 4.8L10.8 0L12 1.2L7.2 6L12 10.8L10.8 12L6 7.2L1.2 12Z"
+              fill="white"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <nav
+      class="h-[72px] flex items-center px-[16px] min-[428px]:px-[32px] md:px-[80px] fixed bg-white w-full z-50"
+      id="nav"
+    >
+      <div
+        class="max-w-[1200px] flex justify-between w-full mx-auto items-center"
+      >
+        <div class="flex items-center gap-8">
+          <img
+            src="./assets/Compressed/Manyx logo.webp"
+            alt=""
+            class="h-[32px] saturate-200"
+          />
+          <div class="flex gap-5 hidden md:flex">
+            <a
+              href="#home"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Home
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Home
+              </div>
+            </a>
+            <a
+              href="#service1"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Services
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Services
+              </div>
+            </a>
+            <a
+              href="#about"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                About
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                About
+              </div>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="gap-4 items-center hidden md:flex">
+            <a
+              href="./gallery.html"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Portfolio
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Portfolio
+              </div>
+            </a>
+            <a
+              href="#contact"
+              class="text-[14px] bg-dark-1 px-3 py-2 rounded-[8px]"
+              >Contact Us</a
+            >
+          </div>
+          <a href="#a" onclick="openNav()">
+            <svg
+              width="18"
+              height="12"
+              viewBox="0 0 18 12"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="md:hidden"
+            >
+              <path
+                class="md:hidden"
+                d="M0 12V10H18V12H0ZM0 7V5H18V7H0ZM0 2V0H18V2H0Z"
+                fill="#1D1B20"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div class="h-[72px]"></div>
+    <div
+      class="bg-[url(../assets/Compressed/Herobg.webp)] bg-bottom bg-no-repeat bg-contain py-5 h-[110dvh] max-[450px]:h-[90dvh] max-[765px]:h-[100dvh] px-[16px] min-[428px]:px-[32px] md:px-[80px]"
+      id="home"
+    >
+      <div class="flex flex-col justify-center max-w-[1100px] mx-auto">
+        <h1
+          class="text-[46px] max-w-[900px] mx-auto leading-[110%] text-center outfit max-[450px]:text-[37px]"
+        >
+          Single Platform to get perfect prints, delivered On Time
+        </h1>
+        <p class="max-w-[750px] text-center mx-auto mt-5">
+          We create premium — high-quality business cards, flyers, banners,
+          brochures, stickers, labels, packaging, books, T-shirts, large format
+          prints, and custom design support.
+        </p>
+        <div
+          class="flex mx-auto gap-8 bg-cover bg-no-repeat bg-center p-5 rounded-[16px] items-center"
+        >
+          <a
+            href=""
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            Portfolio
+          </a>
+          <a
+            href="./index.html#home"
+            class="flex flex-col overflow-hidden h-[24px] transition group"
+          >
+            <div
+              class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Learn More
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Learn More
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      class="bg-tetiary px-[16px] min-[428px]:px-[32px] md:px-[80px] py-20"
+      id="about"
+    >
+      <div
+        class="max-w-[1200px] flex mx-auto items-center justify-between gap-20 max-[1060px]:gap-8 max-[670px]:flex-col max-[670px]:items-center"
+      >
+        <div class="max-w-[450px] max-">
+          <h2 class="text-[29px] max-[770px]:text-[29px] leading-[100%] outfit">
+            <span class="text-primary-1">Printing Issues?</span> We Understand
+            Your Frustration. Were here to help!
+          </h2>
+          <p class="text-dark-2 mt-[8px]">
+            You’ve invested time and effort into your designs, and the last
+            thing you want is a printing mishap. At Manyx Printing Press, we
+            recognize the importance of getting it right the first time,
+            ensuring your projects meets every deadline without stress.
+          </p>
+          <span class="inline-block mt-[20px]">
+            <a
+              href="./index.html#home"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+              >
+                <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                  Learn More
+                  <svg
+                    class=""
+                    width="11"
+                    height="12"
+                    viewBox="0 0 11 12"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                      fill="#1D1B20"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+              >
+                <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                  Learn More
+                  <svg
+                    class=""
+                    width="11"
+                    height="12"
+                    viewBox="0 0 11 12"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                      fill="#1D1B20"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </a>
+          </span>
+        </div>
+        <img
+          src="./assets/Compressed/About img.webp"
+          alt=""
+          class="max-w-[428px] max-[1060px]:max-w-[274px] w-full"
+        />
+      </div>
+    </div>
+    <div
+      class="grid min-[1000px]:grid-cols-2 max-[1000px]:grid-rows-2 max-[1000px]:scale-y-[-1] max-[425px]:flex max-[425px]:flex-col"
+    >
+      <div
+        class="bg-[url(../assets/Compressed/FeatureImg1.webp)] bg-cover bg-no-repeat max-[1000px]:scale-y-[-1] max-[425px]:h-[400px]"
+      ></div>
+      <div
+        class="bg-secondary-3 px-[79px] py-[80px] max-[1000px]:scale-y-[-1] max-[768px]:px-[32px] max-[425px]:px-[16px]"
+      >
+        <p
+          class="text-blue-700 text-[12px] bg-secondary-2 inline-block px-2 py-1 rounded-[8px]"
+        >
+          Manyx
+        </p>
+        <h2 class="outfit text-[29px] mt-[26px]">
+          Your Local Printing Solution in Delta State
+        </h2>
+        <p class="text-dark-2 mt-[36px]">
+          At Manyx Printing Press, we simplify your printing needs. Our
+          dedicated team ensures your projects are handled with care and
+          precision.
+        </p>
+        <div class="flex mt-[48px] gap-4 max-[650px]:flex-col">
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Local Expertise</h3>
+            <p>
+              We’re committed to quality and timely delivery for all your
+              printing projects.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Customer Focused</h3>
+            <p>
+              Your satisfaction is our priority, ensuring every detail meets
+              your expectations.
+            </p>
+          </div>
+        </div>
+        <div class="flex mt-16 gap-8 items-center">
+          <a
+            id="btn"
+            href=""
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            View portfolio
+          </a>
+          <a
+            href="./index.html#home"
+            class="flex flex-col overflow-hidden h-[24px] transition group"
+          >
+            <div
+              class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      class="py-[160px] bg-[url(/assets/Compressed/featureImg2.webp)] bg-no-repeat px-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px]"
+    >
+      <div
+        class="flex justify-between max-w-[1200px] mx-auto gap-[80px] max-[660px]:flex-col"
+      >
+        <div>
+          <h2 class="text-[37px] max-w-[500px] outfit">
+            Why Choose
+            <span class="text-dark-2">Manyx Printing Press?</span>
+          </h2>
+        </div>
+        <div class="flex flex-col gap-[80px]">
+          <div class="flex flex-col">
+            <svg
+              width="76"
+              height="73"
+              viewBox="0 0 76 73"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect y="0.5" width="76" height="72" rx="16" fill="#FC2F01" />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M59.9783 27.3365C59.8419 24.9203 56.7929 24.2641 55.0081 25.8985V25.8985C53.1392 27.7657 50.4935 27.7657 48.6246 25.8985C46.7542 24.0284 46.7542 21.3861 48.6246 19.5174C50.3469 17.7955 52.1982 15.7565 52.1688 15.7477C47.1631 13.4386 41.0434 14.3312 36.9186 18.4532C34.4175 20.952 33.106 24.1829 32.9738 27.4537C32.8512 30.4878 32.3109 33.6913 30.1632 35.838L17.7634 48.2318C15.4122 50.5805 15.4122 54.3898 17.7634 56.7385C20.1145 59.0872 23.9256 59.0872 26.2768 56.7385L38.6768 44.3444C40.8236 42.1986 44.0255 41.6592 47.0584 41.5385C50.3347 41.4081 53.5707 40.096 56.0738 37.5951C58.8962 34.7736 60.1865 31.025 59.9783 27.3365Z"
+                fill="white"
+              />
+            </svg>
+            <h2 class="text-[29px] mt-[20px] font-[500] outfit">
+              Stress-Free Setup
+            </h2>
+            <p class="text-dark-2 max-w-[439px] mt-[12px]">
+              Say goodbye to uncertainty about bleeds and color accuracy,
+              ensuring your designs achieve precise and vivid results every
+              time.
+            </p>
+          </div>
+          <div class="flex flex-col">
+            <svg
+              width="76"
+              height="73"
+              viewBox="0 0 76 73"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect y="0.5" width="76" height="72" rx="16" fill="#FC2F01" />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M49.8098 23.7777C44.5815 25.5355 43.6241 30.5206 43.9615 33.6875C40.232 28.5153 40.3846 22.5683 40.3846 14C28.4234 19.3198 31.205 34.655 30.8462 39.3125C27.838 36.4086 27.2692 29.4688 27.2692 29.4688C24.0929 31.3967 22.5 36.5436 22.5 40.7188C22.5 50.8156 29.4392 59 38 59C46.5608 59 53.5 50.8156 53.5 40.7188C53.5 34.7183 49.7645 31.9508 49.8098 23.7777Z"
+                fill="white"
+              />
+            </svg>
+            <h2 class="text-[29px] mt-[20px] font-[500] outfit">
+              Fast, On-Time Delivery
+            </h2>
+            <p class="text-dark-2 max-w-[439px] mt-[12px]">
+              With our efficient service, you can confidently meet every
+              deadline, ensuring your projects are completed on time and to the
+              highest standard.
+            </p>
+          </div>
+          <div class="flex flex-col">
+            <svg
+              width="76"
+              height="73"
+              viewBox="0 0 76 73"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect y="0.5" width="76" height="72" rx="16" fill="#FC2F01" />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M38 12.5C33.3755 18.0965 23 37.217 23 45.5C23 53.7845 29.717 60.5 38 60.5C46.283 60.5 53 53.7845 53 45.5C53 37.217 42.518 17.99 38 12.5Z"
+                fill="white"
+              />
+            </svg>
+            <h2 class="text-[29px] mt-[20px] font-[500] outfit">
+              Vibrant Prints
+            </h2>
+            <p class="text-dark-2 max-w-[439px] mt-[12px]">
+              Experience breathtaking colors that truly captivate with our
+              environment friendly inks, ensuring your designs stand out while
+              being kind to the planet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="grid min-[1000px]:grid-cols-2 max-[1000px]:grid-rows-2 max-[1000px]:scale-y-[-1] max-[425px]:flex max-[425px]:flex-col"
+      id="service1"
+    >
+      <div
+        class="bg-[url(../assets/Compressed/FeatureImg3.webp)] bg-cover bg-no-repeat max-[1000px]:scale-y-[-1] max-[425px]:h-[400px] bg-center"
+      ></div>
+      <div
+        class="bg-secondary-3 px-[79px] py-[80px] max-[1000px]:scale-y-[-1] max-[768px]:px-[32px] max-[425px]:px-[16px]"
+      >
+        <p
+          class="text-blue-700 text-[12px] bg-secondary-2 inline-block px-2 py-1 rounded-[8px]"
+        >
+          Flyers
+        </p>
+        <h2 class="outfit text-[29px] mt-[26px]">
+          Professional Flyer Printing That Stands Out
+        </h2>
+        <p class="text-dark-2 mt-[36px]">
+          Whether you need a few copies or a large batch, our flyer printing
+          service guarantees vibrant, eye-catching designs that capture
+          attention.
+        </p>
+        <div class="flex mt-[48px] gap-4 max-[650px]:flex-col">
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Quality Assurance</h3>
+            <p>
+              We ensure your flyers are printed to perfection, meeting your
+              exact specifications.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Fast Turnaround</h3>
+            <p>
+              Get your flyers quickly without compromising on quality or detail.
+            </p>
+          </div>
+        </div>
+        <div class="flex mt-16 gap-8 items-center">
+          <a
+            id="btn"
+            href=""
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            View portfolio
+          </a>
+          <a
+            href="./index.html#home"
+            class="flex flex-col overflow-hidden h-[24px] transition group"
+          >
+            <div
+              class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      class="grid min-[1000px]:grid-cols-2 max-[1000px]:grid-rows-2 max-[425px]:flex max-[425px]:flex-col"
+    >
+      <div
+        class="bg-secondary-3 px-[79px] py-[80px] max-[768px]:px-[32px] max-[425px]:px-[16px]"
+      >
+        <p
+          class="text-blue-700 text-[12px] bg-secondary-2 inline-block px-2 py-1 rounded-[8px]"
+        >
+          Posters
+        </p>
+        <h2 class="outfit text-[29px] mt-[26px]">
+          Create Stunning Posters That Capture Attention
+        </h2>
+        <p class="text-dark-2 mt-[36px]">
+          Our poster printing services are designed to make a lasting
+          impression. With top-quality materials and vibrant, eco-friendly inks,
+          your posters will truly stand out from the crowd.
+        </p>
+        <div class="flex mt-[48px] gap-4 max-[650px]:flex-col">
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Quality Materials</h3>
+            <p>
+              We use premium paper for durability and stunning visual appeal.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Eco-Friendly Inks</h3>
+            <p>
+              Our inks are environment friendly, ensuring vibrant colors without
+              harming the planet.
+            </p>
+          </div>
+        </div>
+        <div class="flex mt-16 gap-8 items-center">
+          <a
+            id="btn"
+            href=""
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            View portfolio
+          </a>
+          <a
+            href="./index.html#home"
+            class="flex flex-col overflow-hidden h-[24px] transition group"
+          >
+            <div
+              class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div
+        class="bg-[url(../assets/Compressed/FeatureImg4.webp)] bg-cover bg-no-repeat max-[425px]:h-[400px] bg-center scale-x-[-1]"
+      ></div>
+    </div>
+    <div
+      class="grid min-[1000px]:grid-cols-2 max-[1000px]:grid-rows-2 max-[1000px]:scale-y-[-1] max-[425px]:flex max-[425px]:flex-col"
+    >
+      <div
+        class="bg-[url(../assets/Compressed/FeatureImg5.webp)] bg-cover bg-no-repeat max-[1000px]:scale-y-[-1] max-[425px]:h-[400px] bg-center"
+      ></div>
+      <div
+        class="bg-secondary-3 px-[79px] py-[80px] max-[1000px]:scale-y-[-1] max-[768px]:px-[32px] max-[425px]:px-[16px]"
+      >
+        <p
+          class="text-blue-700 text-[12px] bg-secondary-2 inline-block px-2 py-1 rounded-[8px]"
+        >
+          Banners
+        </p>
+        <h2 class="outfit text-[29px] mt-[26px]">
+          High-Quality Banners for Every Occasion
+        </h2>
+        <p class="text-dark-2 mt-[36px]">
+          Our banner printing solutions are designed for maximum impact. Whether
+          for indoor displays or outdoor events, we ensure durability and
+          vibrant colors.
+        </p>
+        <div class="flex mt-[48px] gap-4 max-[650px]:flex-col">
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">Durable Quality</h3>
+            <p>
+              Long-lasting materials that withstand the elements and maintain
+              their brilliance.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-[600]">High Visibility</h3>
+            <p>
+              Capture attention with bold designs and eye-catching graphics.s
+            </p>
+          </div>
+        </div>
+        <div class="flex mt-16 gap-8 items-center">
+          <a
+            id="btn"
+            href=""
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            View portfolio
+          </a>
+          <a
+            href="./index.html#home"
+            class="flex flex-col overflow-hidden h-[24px] transition group"
+          >
+            <div
+              class="inline group-hover:translate-y-[-21px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="inline group-hover:translate-y-[-25px] transition text-[16px]"
+            >
+              <div class="flex gap-2 items-center max-[375px]:text-[14px]">
+                Contact us
+                <svg
+                  class=""
+                  width="11"
+                  height="12"
+                  viewBox="0 0 11 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8.28329 6.66666H0.166626V5.33332H8.28329L4.54996 1.59999L5.49996 0.666656L10.8333 5.99999L5.49996 11.3333L4.54996 10.4L8.28329 6.66666Z"
+                    fill="#1D1B20"
+                  />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="px-[80px] py-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px]"
+    >
+      <div class="max-w-[1200px] mx-auto flex flex-col gap-[80px]">
+        <div
+          class="flex gap-[80px] max-[768px]:flex-col max-[768px]:gap-[40px] max-[425px]:gap-[20px]"
+        >
+          <h2
+            class="text-[37px] max-w-[500px] outfit leading-[100%] max-[425px]:text-[29px]"
+          >
+            Our Impact: Delivering Quality Prints and Exceptional Service Every
+            Time
+          </h2>
+          <div
+            class="flex flex-col gap-[36px] max-[768px]:gap-[20px] max-[425px]:gap-[8px]"
+          >
+            <p>
+              With over 1,000 projects completed, we pride ourselves on customer
+              satisfaction. Join the many businesses that trust us for their
+              printing needs.
+            </p>
+            <div class="flex gap-[16px]">
+              <div class="flex flex-col gap-[12px]">
+                <h2 class="text-[37px] outfit">100%</h2>
+                <p>Satisfaction guaranteed with every print job we handle.</p>
+              </div>
+              <div class="flex flex-col gap-[12px]">
+                <h2 class="text-[37px] outfit">14</h2>
+                <p>Years of experience in the printing industry.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="h-[500px] w-full bg-[url(../assets/Compressed/Level.webp)] bg-cover bg-no-repeat bg-center rounded-[32px] max-[768px]:h-[300px] max-[425px]:h-[250px]"
+        ></div>
+      </div>
+    </div>
+
+    <div
+      class="px-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px] bg-[url(../assets/Compressed/RectLight.svg)] bg-cover bg-no-repeat bg-center"
+      id=""
+    >
+      <div
+        class="py-[120px] max-w-[1200px] mx-auto text-center max-[425px]:text-left"
+      >
+        <h2
+          class="text-white text-[39px] outfit max-w-[500px] leading-[100%] max-[425px]:text-[29px] font-[500] mx-auto max-[425px]:mx-0"
+        >
+          <span class="text-secondary-4">Check out our projects.</span><br />
+          Let's start CREATING!
+        </h2>
+        <p class="mt-[24px] text-secondary-4">
+          Get inspired.
+          <span class="text-blue-50"> Imagine what we can do for you</span>
+        </p>
+        <a
+          href="#"
+          class="bg-secondary-5 px-[16px] py-[12px] rounded-[20px] border border-secondary-6 text-white inline-block mt-[20px] hover:bg-white hover:text-stone-950 transition"
+          >View the Gallery</a
+        >
+        <a
+          href="#"
+          class="ml-[48px] bg-transparent px-[16px] py-[12px] rounded-[20px] border border-secondary-6 text-white inline-block mt-[32px] hover:bg-white hover:text-stone-950 transition max-[425px]:ml-4"
+          >Contact</a
+        >
+      </div>
+    </div>
+    <div
+      class="px-[80px] py-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px]"
+    >
+      <div class="max-w-[1200px]">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="grid gap-4">
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-1.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-2.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="grid gap-4">
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-3.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-4.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-5.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="grid gap-4">
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-6.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-7.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-8.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="grid gap-4">
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-9.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-10.jpg"
+                alt=""
+              />
+            </div>
+            <div>
+              <img
+                class="h-auto max-w-full rounded-lg"
+                src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-11.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center pt-12">
+          <a
+            href="./gallery.html"
+            class="bg-primary-1 hover:bg-black transition text-white py-3 px-4 rounded-[100px] w-[159px] max-[378px]:w-[130px] text-center"
+          >
+            SHOW MORE
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      class="px-[80px] py-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px]"
+      id="contact"
+    >
+      <div class="max-w-[1200px]">
+        <div
+          class="flex justify-between max-[980px]:flex-col max-[980px]:gap-[32px]"
+        >
+          <div>
+            <p
+              class="text-blue-700 text-[12px] bg-secondary-2 inline-block px-2 py-1 rounded-[8px]"
+            >
+              Locations
+            </p>
+            <h2 class="text-[37px] mt-[20px]">Get in touch</h2>
+            <p class="max-w-[375px] mt-[8px]">
+              Visit us at Manyx Printing Press, your trusted local printer in
+              Warri, Delta State.
+            </p>
+          </div>
+          <div class="flex flex-col gap-[32px]">
+            <div class="flex gap-[24px]">
+              <svg
+                width="40"
+                height="41"
+                viewBox="0 0 40 41"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  y="0.358398"
+                  width="40"
+                  height="40"
+                  rx="20"
+                  fill="#FFDDB7"
+                />
+                <path
+                  d="M30 14.3584C30 13.2584 29.1 12.3584 28 12.3584H12C10.9 12.3584 10 13.2584 10 14.3584M30 14.3584V26.3584C30 27.4584 29.1 28.3584 28 28.3584H12C10.9 28.3584 10 27.4584 10 26.3584V14.3584M30 14.3584L20 21.3584L10 14.3584"
+                  stroke="#FC2F01"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="flex flex-col gap-[12px]">
+                <h2 class="outfit font-[500] text-[18px]">Email</h2>
+                <a
+                  href="mailto:manyxprintshop333@gmail.com"
+                  class="text-dark-2 underline"
+                >
+                  manyxprintshop333@gmail.com
+                </a>
+              </div>
+            </div>
+            <div class="flex gap-[24px]">
+              <svg
+                width="40"
+                height="41"
+                viewBox="0 0 40 41"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  y="0.358398"
+                  width="40"
+                  height="40"
+                  rx="20"
+                  fill="#FFDDB7"
+                />
+                <path
+                  d="M29.9438 25.3146V28.3146C29.9449 28.5931 29.8879 28.8688 29.7763 29.124C29.6647 29.3792 29.5011 29.6082 29.2959 29.7965C29.0906 29.9848 28.8484 30.1281 28.5845 30.2173C28.3207 30.3066 28.0412 30.3397 27.7638 30.3146C24.6866 29.9803 21.7308 28.9288 19.1338 27.2446C16.7176 25.7093 14.6691 23.6608 13.1338 21.2446C11.4438 18.6358 10.392 15.6656 10.0638 12.5746C10.0388 12.2981 10.0717 12.0194 10.1603 11.7563C10.2489 11.4931 10.3914 11.2513 10.5785 11.0462C10.7657 10.8412 10.9936 10.6773 11.2476 10.5652C11.5016 10.453 11.7761 10.3949 12.0538 10.3946H15.0538C15.5391 10.3899 16.0096 10.5617 16.3775 10.8782C16.7455 11.1946 16.9859 11.6341 17.0538 12.1146C17.1804 13.0747 17.4152 14.0174 17.7538 14.9246C17.8883 15.2826 17.9174 15.6715 17.8377 16.0455C17.7579 16.4195 17.5726 16.7627 17.3038 17.0346L16.0338 18.3046C17.4573 20.8082 19.5302 22.8811 22.0338 24.3046L23.3038 23.0346C23.5757 22.7658 23.9189 22.5805 24.2929 22.5007C24.6669 22.421 25.0559 22.4501 25.4138 22.5846C26.3211 22.9232 27.2637 23.158 28.2238 23.2846C28.7095 23.3532 29.1532 23.5978 29.4703 23.9721C29.7874 24.3464 29.9559 24.8242 29.9438 25.3146Z"
+                  stroke="#FC2F01"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="flex flex-col gap-[12px]">
+                <h2 class="outfit font-[500] text-[18px]">Phone</h2>
+                <div class="flex gap-1 max-[425px]:flex-col">
+                  <a href="tel:+234 811 105 7294" class="text-dark-2 underline">
+                    +234 811 105 7294,
+                  </a>
+                  <a href="tel:+234 915 554 7596" class="text-dark-2 underline">
+                    +234 915 554 7596
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="flex gap-[24px]">
+              <svg
+                width="40"
+                height="41"
+                viewBox="0 0 40 41"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  y="0.358398"
+                  width="40"
+                  height="40"
+                  rx="20"
+                  fill="#FFDDB7"
+                />
+                <path
+                  d="M20 30.3584C19.7667 30.3584 19.5667 30.2917 19.4 30.1584C19.2333 30.0251 19.1083 29.8501 19.025 29.6334C18.7083 28.7001 18.3083 27.8251 17.825 27.0084C17.3583 26.1917 16.7 25.2334 15.85 24.1334C15 23.0334 14.3083 21.9834 13.775 20.9834C13.2583 19.9834 13 18.7751 13 17.3584C13 15.4084 13.675 13.7584 15.025 12.4084C16.3917 11.0417 18.05 10.3584 20 10.3584C21.95 10.3584 23.6 11.0417 24.95 12.4084C26.3167 13.7584 27 15.4084 27 17.3584C27 18.8751 26.7083 20.1417 26.125 21.1584C25.5583 22.1584 24.9 23.1501 24.15 24.1334C23.25 25.3334 22.5667 26.3334 22.1 27.1334C21.65 27.9167 21.275 28.7501 20.975 29.6334C20.8917 29.8667 20.7583 30.0501 20.575 30.1834C20.4083 30.3001 20.2167 30.3584 20 30.3584ZM20 26.7834C20.2833 26.2167 20.6 25.6584 20.95 25.1084C21.3167 24.5584 21.85 23.8251 22.55 22.9084C23.2667 21.9751 23.85 21.1167 24.3 20.3334C24.7667 19.5334 25 18.5417 25 17.3584C25 15.9751 24.5083 14.8001 23.525 13.8334C22.5583 12.8501 21.3833 12.3584 20 12.3584C18.6167 12.3584 17.4333 12.8501 16.45 13.8334C15.4833 14.8001 15 15.9751 15 17.3584C15 18.5417 15.225 19.5334 15.675 20.3334C16.1417 21.1167 16.7333 21.9751 17.45 22.9084C18.15 23.8251 18.675 24.5584 19.025 25.1084C19.3917 25.6584 19.7167 26.2167 20 26.7834ZM20 19.8584C20.7 19.8584 21.2917 19.6167 21.775 19.1334C22.2583 18.6501 22.5 18.0584 22.5 17.3584C22.5 16.6584 22.2583 16.0667 21.775 15.5834C21.2917 15.1001 20.7 14.8584 20 14.8584C19.3 14.8584 18.7083 15.1001 18.225 15.5834C17.7417 16.0667 17.5 16.6584 17.5 17.3584C17.5 18.0584 17.7417 18.6501 18.225 19.1334C18.7083 19.6167 19.3 19.8584 20 19.8584Z"
+                  fill="#FC2F01"
+                />
+              </svg>
+              <div class="flex flex-col gap-[12px]">
+                <h2 class="outfit font-[500] text-[18px]">Location</h2>
+                <a
+                  href="https://maps.app.goo.gl/q3DhzGzGoiihsBw37"
+                  class="text-dark-2 underline"
+                >
+                  145 Sapele Road, Warri, Delta State, Nigeria
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3971.341124095489!2d5.752497074984844!3d5.516286994463778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNcKwMzAnNTguNiJOIDXCsDQ1JzE4LjMiRQ!5e0!3m2!1sen!2sng!4v1756036498456!5m2!1sen!2sng"
+          width="100%"
+          height="450px"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="mt-[40px] rounded-[16px] max-[425px]:h-[300px]"
+        ></iframe>
+      </div>
+    </div>
+
+    <footer class="bg-white rounded-lg m-4">
+      <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+          <a
+            href=""
+            class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse"
+          >
+            <img
+              src="./assets/Compressed/Manyx logo.webp"
+              class="h-8 backdrop-grayscale-100"
+              alt="Flowbite Logo"
+            />
+          </a>
+          <ul
+            class="flex flex-wrap items-center mb-6 text-sm font-medium text-gray-500 sm:mb-0"
+          >
+            <li>
+              <a
+                href="#about"
+                class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+              >
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  About
+                </div>
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  About
+                </div>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#service1"
+                class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+              >
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Services
+                </div>
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Services
+                </div>
+              </a>
+            </li>
+            <li>
+              <a
+                href="./gallery.html"
+                class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+              >
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Gallery
+                </div>
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Gallery
+                </div>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+              >
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Contact
+                </div>
+                <div
+                  class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                >
+                  Contact
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
+        <span class="block text-sm text-gray-500 sm:text-center"
+          >© 2025
+          <a href="https://flowbite.com/" class="hover:underline">Manyx™</a>.
+          All Rights Reserved.</span
+        >
+      </div>
+    </footer>
+
+    <script src="./src/scripts/script.js"></script>
+  </body>
+</html>

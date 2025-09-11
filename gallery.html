@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div
+      id="mobile-menu"
+      class="bg-neutral-950 fixed h-dvh w-dvw z-[100] flex justify-between px-[16px] pt-[16px] transition-all duration-300 ease-in-out md:hidden"
+    >
+      <div class="flex flex-col gap-4">
+        <a
+          href="./index.hmtl#home"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Home</a
+        >
+        <a
+          href="./index.html#service1"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Services</a
+        >
+        <a
+          href="./index.html#about"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >About</a
+        >
+        <a
+          href="./gallery.html"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Portfolio</a
+        >
+        <a
+          href="./index.html#contact"
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Contact us</a
+        >
+      </div>
+      <div>
+        <a href="#a" onclick="closeNav()">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 12 12"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="mt-4"
+          >
+            <path
+              d="M1.2 12L0 10.8L4.8 6L0 1.2L1.2 0L6 4.8L10.8 0L12 1.2L7.2 6L12 10.8L10.8 12L6 7.2L1.2 12Z"
+              fill="white"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <nav
+      class="h-[72px] flex items-center px-[16px] min-[428px]:px-[32px] md:px-[80px] fixed bg-white w-full z-50"
+      id="nav"
+    >
+      <div
+        class="max-w-[1200px] flex justify-between w-full mx-auto items-center"
+      >
+        <div class="flex items-center gap-8">
+          <img
+            src="./assets/Compressed/Manyx logo.webp"
+            alt=""
+            class="h-[32px] saturate-200"
+          />
+          <div class="flex gap-5 hidden md:flex">
+            <a
+              href="./index.html#home"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Home
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Home
+              </div>
+            </a>
+            <a
+              href="./index.html#service1"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Services
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Services
+              </div>
+            </a>
+            <a
+              href="./index.html#about"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                About
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                About
+              </div>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="gap-4 items-center hidden md:flex">
+            <a
+              href="#"
+              class="flex flex-col overflow-hidden h-[24px] transition group"
+            >
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Portfolio
+              </div>
+              <div
+                class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+              >
+                Portfolio
+              </div>
+            </a>
+            <a
+              href="index.html#contact"
+              class="text-[14px] bg-dark-1 px-3 py-2 rounded-[8px]"
+              >Contact Us</a
+            >
+          </div>
+          <a href="#a" onclick="openNav()">
+            <svg
+              width="18"
+              height="12"
+              viewBox="0 0 18 12"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="md:hidden"
+            >
+              <path
+                class="md:hidden"
+                d="M0 12V10H18V12H0ZM0 7V5H18V7H0ZM0 2V0H18V2H0Z"
+                fill="#1D1B20"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div class="smooth__wrapper">
+      <div class="smooth__content">
+        <div class="h-[72px]"></div>
+        <div
+          class="px-[80px] py-[80px] max-[770px]:px-[32px] max-[425px]:px-[16px]"
+        >
+          <div class="max-w-[1200px]">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div class="grid gap-4">
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-1.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-2.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-1.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-2.jpg"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="grid gap-4">
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-3.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-4.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-5.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-3.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-4.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-5.jpg"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="grid gap-4">
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-6.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-7.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-8.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-6.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-7.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-8.jpg"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="grid gap-4">
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-9.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-10.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-11.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-9.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-10.jpg"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <img
+                    class="h-auto max-w-full rounded-lg"
+                    id="img"
+                    src="https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-11.jpg"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="bg-white rounded-lg m-4">
+          <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+            <div class="sm:flex sm:items-center sm:justify-between">
+              <a
+                href=""
+                class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse"
+              >
+                <img
+                  src="./assets/Compressed/Manyx logo.webp"
+                  class="h-8 backdrop-grayscale-100"
+                  alt="Flowbite Logo"
+                />
+              </a>
+              <ul
+                class="flex flex-wrap items-center mb-6 text-sm font-medium text-gray-500 sm:mb-0"
+              >
+                <li>
+                  <a
+                    href="./index.html#about"
+                    class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+                  >
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      About
+                    </div>
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      About
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="./index.html#service1"
+                    class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+                  >
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Services
+                    </div>
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Services
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="./gallery.html"
+                    class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+                  >
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Gallery
+                    </div>
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Gallery
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="./index.html#contact"
+                    class="flex flex-col overflow-hidden h-[24px] transition group me-4 md:me-6"
+                  >
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Contact
+                    </div>
+                    <div
+                      class="inline group-hover:translate-y-[-21px] transition text-[14px]"
+                    >
+                      Contact
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
+            <span class="block text-sm text-gray-500 sm:text-center"
+              >© 2025
+              <a href="https://flowbite.com/" class="hover:underline">Manyx™</a
+              >. All Rights Reserved.</span
+            >
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="./src/scripts/script.js"></script>
+  </body>
+</html>

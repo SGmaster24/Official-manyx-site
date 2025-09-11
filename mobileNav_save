@@ -1,0 +1,49 @@
+<div
+      id="mobile-menu"
+      class="bg-neutral-950 fixed h-dvh w-dvw z-10 flex justify-between px-[16px] pt-[16px] transition-all duration-300 ease-in-out md:hidden"
+    >
+      <div class="flex flex-col gap-4">
+        <a
+          href=""
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Home</a
+        >
+        <a
+          href=""
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Services</a
+        >
+        <a
+          href=""
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >About</a
+        >
+        <a
+          href=""
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Quote</a
+        >
+        <a
+          href=""
+          class="text-white text-[29px] underline hover:no-underline transition"
+          >Contact us</a
+        >
+      </div>
+      <div>
+        <a href="#" onclick="closeNav()">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 12 12"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="mt-4"
+          >
+            <path
+              d="M1.2 12L0 10.8L4.8 6L0 1.2L1.2 0L6 4.8L10.8 0L12 1.2L7.2 6L12 10.8L10.8 12L6 7.2L1.2 12Z"
+              fill="white"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
